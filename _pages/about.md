@@ -8,10 +8,7 @@ profile:
   image: profile_pic.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p><a href="https://iaifi.org/">IAIFI</a> Fellow</p>
-    <p>Physics Department, MIT</p>
-    <p>Cambridge, MA</p>
-    <p><a href="mailto:sambt@mit.edu">sambt@mit.edu</a></p>
+    <p class="profile-links"><a href="mailto:sambt@mit.edu">email</a> · <a href="https://scholar.google.com/citations?user=zDglo-kAAAAJ&hl=en" target="_blank">scholar</a> · <a href="https://x.com/bright_thonney" target="_blank">x</a> · <a href="https://github.com/SamBT" target="_blank">github</a> · <a href="https://www.linkedin.com/in/sam-bright-thonney-8a5b14b4" target="_blank">linkedin</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

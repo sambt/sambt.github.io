@@ -19,11 +19,37 @@ strong {
   color: var(--global-text-color);
 }
 
+// Site typeface
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar,
+.btn,
+input,
+textarea,
+.tooltip,
+.popover {
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+}
+
+body {
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
 hr {
   border-top: 1px solid var(--global-divider-color);
 }
 
-table {
+table,
+.table {
+  color: var(--global-text-color);
+
   td,
   th {
     font-size: 1rem;
@@ -197,8 +223,7 @@ ul.task-list input[type="checkbox"] {
 
   .more-info {
     margin-bottom: 5px;
-    margin-top: 5px;
-    font-family: monospace;
+    margin-top: 0.5rem;
 
     p {
       display: inline-block;
@@ -237,6 +262,14 @@ ul.task-list input[type="checkbox"] {
     &:hover {
       color: var(--global-theme-color);
       text-decoration: none;
+    }
+  }
+
+  &.scholar-link a {
+    color: var(--global-theme-color);
+
+    &:hover {
+      text-decoration: underline;
     }
   }
 }
@@ -727,7 +760,7 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 0.8em;
 
       .preview {
       }
@@ -756,35 +789,38 @@ footer.sticky-bottom {
         }
       }
 
-      .title {
-        font-weight: bolder;
+      .pub {
+        background: var(--global-card-bg-color);
+        border: 1px solid var(--global-divider-color);
+        border-radius: 2px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+        padding: 0.9em 1.2em;
       }
 
-      .author {
+      .title {
+        font-size: 1.05rem;
+        line-height: 1.4;
+        margin-bottom: 0.3em;
+
         a {
-          border-bottom: 1px dashed var(--global-theme-color);
+          color: var(--global-theme-color);
 
           &:hover {
-            border-bottom-style: solid;
-            text-decoration: none;
+            color: var(--global-theme-color);
+            text-decoration: underline;
           }
         }
+      }
 
-        > em {
-          border-bottom: 1px solid;
-          font-style: normal;
-        }
+      .author,
+      .venue {
+        font-size: 0.875rem;
+        color: var(--global-text-color-light);
+      }
 
-        > span.more-authors {
-          color: var(--global-text-color-light);
-          border-bottom: 1px dashed var(--global-text-color-light);
-          cursor: pointer;
-
-          &:hover {
-            color: var(--global-text-color);
-            border-bottom: 1px dashed var(--global-text-color);
-          }
-        }
+      .author .self {
+        color: var(--global-text-color);
+        font-weight: 600;
       }
 
       .links {
