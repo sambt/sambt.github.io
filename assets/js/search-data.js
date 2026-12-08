@@ -96,7 +96,7 @@ ninja.data = [{
         title: 'X',
         section: 'Socials',
         handler: () => {
-          window.open("https://twitter.com/bright_thonney", "_blank");
+          window.open("https://twitter.com/_sambt", "_blank");
         },
       },{
       id: 'light-theme',
